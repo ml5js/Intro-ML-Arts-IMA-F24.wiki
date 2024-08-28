@@ -1,5 +1,7 @@
 This is where I am putting readings and resources that I am not sure where to place as of just yet.
 
+https://knowingmachines.org/models-all-the-way -- For generative AI images
+
 ## Supplemental Materials
 
 - [Feminist Data Set](https://carolinesinders.com/wp-content/uploads/2020/05/Feminist-Data-Set-Final-Draft-2020-0526.pdf), a tool kit to interrogate every step of the AI process by Caroline Sinders.
