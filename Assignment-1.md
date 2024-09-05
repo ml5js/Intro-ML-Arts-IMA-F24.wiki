@@ -3,6 +3,7 @@
 2. Complete the [assignment as described on the Session 1 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F24/tree/main/01-introduction#assignment-1) and post a link to your work below. (_**Due before next class**_)
 
 ## Post your work
-You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://www.nyu.edu/servicelink/KB0012245) and use any name or alias below as you see fit.
+
+(Please note you are welcome to post under a pseudonym and/or password protect your published assignment. For NYU blogs, privacy options are covered in the [NYU Wordpress Knowledge Base](https://wp.nyu.edu/knowledge/). Finally, if you prefer not to post your assignment at all here, you may email the submission.)
 
  - Name - [post title](post url)
