@@ -1,6 +1,6 @@
 ## Instructions
 1. Review [Session 1 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F24/tree/main/01-introduction).
-2. Complete the [assignment as described on the Session 1 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F24/tree/main/01-introduction#assignment-1) and post a link to your work below. (_**Due before next class**_)
+2. Complete the [assignment as described on the Session 1 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F24/tree/main/01-introduction#assignment-1) and post a link to your work below. (_**Due before next class, if you are able please post by 9am, Thursday, September 12**_)
 
 ## Post your work
 
