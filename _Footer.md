@@ -1,0 +1,1 @@
+Luna Chen - [Assignment 1 Blog Link](https://xxhyz.notion.site/Intro-to-ML-for-the-Arts-cae4373bbcec4bd6aaa6a2d551a0e3ce)
