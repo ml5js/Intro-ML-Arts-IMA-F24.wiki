@@ -4,4 +4,4 @@ Clarissa Pace - [Assignment 1](https://loud-geometry-597.notion.site/Week-1-Imag
 
 Kaitlyn Zou - [Assignment 1](https://kaitlyn-zou.notion.site/Week-1-Introduction-MobileNet-Image-Classification-7396279eed6f4597803bd7089f081864)
 
-Tamara Bueno - [Assignment 1] (https://www.notion.so/Assignment-1-7832dacebf5b417799afcaf639a72843?pvs=4)
+Tamara Bueno - [Assignment 1](https://www.notion.so/Assignment-1-7832dacebf5b417799afcaf639a72843?pvs=4)
