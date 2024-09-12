@@ -12,4 +12,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Kaitlyn Zou - [Assignment 1](https://kaitlyn-zou.notion.site/Week-1-Introduction-MobileNet-Image-Classification-7396279eed6f4597803bd7089f081864)
  - Tamara Bueno - [Assignment 1](https://www.notion.so/Assignment-1-7832dacebf5b417799afcaf639a72843?pvs=4)
  - Patrik Tuka - [Assignment 01 (Notion Site)](https://patriktuka.notion.site/Assignment-01-a0df4c66bad04799bdb6dc0439ed86fd)
+ - Yiwa(Eva) He - [Assignment 01](https://www.notion.so/Week-1-Introduction-MobileNet-Image-Classification-abf2a1b4d5824b9a936b80dc22024afc)
 
