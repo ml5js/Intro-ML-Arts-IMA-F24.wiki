@@ -16,3 +16,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Christina Wu - [Assignment 1](https://observant-orca-78e.notion.site/Week-1-Assignment-6a915302a61844d6ab77b4ace501b527?pvs=4)
 - Yaashna Gupta - [Assignment 1](https://www.notion.so/Assignment-1-2266de5b74b74292a8af45fe7940f32b?pvs=4)
  - Robert Qu - [Assignment 1](https://github.com/ryq201/MLforCreativesF24/blob/main/WeeklyJournals/README.md)
+- Sophia Sun - [Assignment 1](https://www.notion.so/W1-1e4b16f76b594a9e84b65f23fe6eff44?pvs=4)
