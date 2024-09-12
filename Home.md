@@ -3,6 +3,7 @@ Welcome to the Intro-ML-Arts-IMA-F24 wiki!
 ## Assignments
 
 * [Assignment 1](Assignment-1)
+* [Assignment 2](Assignment-2)
 
 ## Final
 
