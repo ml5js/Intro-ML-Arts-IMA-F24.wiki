@@ -15,3 +15,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Yiwa(Eva) He - [Assignment 1](https://www.notion.so/Week-1-Introduction-MobileNet-Image-Classification-abf2a1b4d5824b9a936b80dc22024afc)
  - Christina Wu - [Assignment 1](https://observant-orca-78e.notion.site/Week-1-Assignment-6a915302a61844d6ab77b4ace501b527?pvs=4)
 - Yaashna Gupta - [Assignment 1](https://www.notion.so/Assignment-1-2266de5b74b74292a8af45fe7940f32b?pvs=4)
+ - Robert Qu - [Assignment 1](https://github.com/ryq201/MLforCreativesF24/blob/main/WeeklyJournals/README.md)
