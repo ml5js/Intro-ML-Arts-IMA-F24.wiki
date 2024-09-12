@@ -7,7 +7,7 @@
 _(Please note you are welcome to post under a pseudonym and/or password protect your published assignment. For NYU blogs, privacy options are covered in the [NYU Wordpress Knowledge Base](https://wp.nyu.edu/knowledge/). Finally, if you prefer not to post your assignment at all here, you may email the submission.)_
 
  - Name - [post title](post url)
- - Luna Chen - [Assignment 1 Blog Link](https://xxhyz.notion.site/Intro-to-ML-for-the-Arts-cae4373bbcec4bd6aaa6a2d551a0e3ce)
+ - Luna Chen - [Assignment 1 Blog Link](https://www.notion.so/xxhyz/Assignment-1-a4a7dcb060154bcea9722b5fe7d2b7e6?pvs=4)
  - Clarissa Pace - [Assignment 1](https://loud-geometry-597.notion.site/Week-1-Image-Classification-958a93c4c5114cd9bdad2c1967803479?pvs=4)
  - Kaitlyn Zou - [Assignment 1](https://kaitlyn-zou.notion.site/Week-1-Introduction-MobileNet-Image-Classification-7396279eed6f4597803bd7089f081864)
  - Tamara Bueno - [Assignment 1](https://www.notion.so/Assignment-1-7832dacebf5b417799afcaf639a72843?pvs=4)
