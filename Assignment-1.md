@@ -17,3 +17,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Yaashna Gupta - [Assignment 1](https://www.notion.so/Assignment-1-2266de5b74b74292a8af45fe7940f32b?pvs=4)
  - Robert Qu - [Assignment 1](https://github.com/ryq201/MLforCreativesF24/blob/main/WeeklyJournals/README.md)
 - Sophia Sun - [Assignment 1](https://www.notion.so/W1-1e4b16f76b594a9e84b65f23fe6eff44?pvs=4)
+- Ava Auffret - [Assignment 1](https://aerial-marscapone-10a.notion.site/Assignment-1-8199614aa04044df8864ca136635bbd4?pvs=4)
