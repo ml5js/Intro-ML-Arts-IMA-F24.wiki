@@ -16,3 +16,5 @@ Kaitlyn - [Week 2: Dog Breed This or That](https://kaitlyn-zou.notion.site/Week-
 Yaashna - [Week 2 Assignment](https://splashy-gallon-9c7.notion.site/Yaashna-Gupta-s-Week-2-reflection-1065f6d69cd4800098d6c3c5a5595e96)
 
 Luna Chen - [Week 2: Teachable Machine Teach Me](https://xxhyz.notion.site/Assignment-2-10483d2355758017adf8e1eddf5fadee)
+
+Leah - [Week 2: How you feel?](https://incongruous-glider-de0.notion.site/W2-Transfer-Learning-7aaabc7dc751496185102f8c3adfe32e?pvs=4)
