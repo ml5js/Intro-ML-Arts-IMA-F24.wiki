@@ -24,3 +24,5 @@ Yiwa(Eva) He - [Week 2: What's your name?](https://www.notion.so/Week-2-Teachabl
 Christina Wu - [Week 2: Flappy Millie](https://observant-orca-78e.notion.site/Flappy-Millie-10513280a8bc80af8f44dc34a19c3364)
 
 Patrik - [Embodied Flappy Bird](https://patriktuka.notion.site/Assignment-02-1068587e3eb3805895fbf229697c91f8)
+
+Alina - [Week 2](https://ebony-airedale-9a7.notion.site/Week-2-1840b5e308314ccc94bebfb02019d412?pvs=4)
