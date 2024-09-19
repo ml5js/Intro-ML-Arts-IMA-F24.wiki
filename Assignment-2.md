@@ -26,3 +26,5 @@ Christina Wu - [Week 2: Flappy Millie](https://observant-orca-78e.notion.site/Fl
 Patrik - [Embodied Flappy Bird](https://patriktuka.notion.site/Assignment-02-1068587e3eb3805895fbf229697c91f8)
 
 Alina - [Week 2](https://ebony-airedale-9a7.notion.site/Week-2-1840b5e308314ccc94bebfb02019d412?pvs=4)
+
+Robert - [Week 2 - Reactions](https://github.com/ryq201/MLforCreativesF24/blob/main/WeeklyJournals/week2.md)
