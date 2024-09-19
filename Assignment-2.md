@@ -22,3 +22,5 @@ Leah - [Week 2: How you feel?](https://incongruous-glider-de0.notion.site/W2-Tra
 Yiwa(Eva) He - [Week 2: What's your name?](https://www.notion.so/Week-2-Teachable-Machines-1066c7a2f24d80c892bcd16bf29c860d)
 
 Christina Wu - [Week 2: Flappy Millie](https://observant-orca-78e.notion.site/Flappy-Millie-10513280a8bc80af8f44dc34a19c3364)
+
+Patrik - [Embodied Flappy Bird](https://patriktuka.notion.site/Assignment-02-1068587e3eb3805895fbf229697c91f8), [IntroToML-Ass2](https://editor.p5js.org/pt2591/sketches/2GJ08tgkt)
