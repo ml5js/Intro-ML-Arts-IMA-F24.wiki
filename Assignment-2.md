@@ -18,3 +18,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Alina - [Week 2](https://ebony-airedale-9a7.notion.site/Week-2-1840b5e308314ccc94bebfb02019d412?pvs=4)
  - Robert - [Week 2 - Reactions](https://github.com/ryq201/MLforCreativesF24/blob/main/WeeklyJournals/week2.md)
  - Sophia - [Week 2 - Kill the Monster](https://www.notion.so/Kill-the-Monster-106bc90a12cc80ebb434d1ba74d9a39e?pvs=4)
+ - Claire - [Week 2 - music player](https://equal-notebook-5fd.notion.site/Week-2-f1f150b723314a6b81baa01cdc24edb2?pvs=4)
