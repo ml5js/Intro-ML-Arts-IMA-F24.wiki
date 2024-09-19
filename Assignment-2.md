@@ -28,3 +28,5 @@ Patrik - [Embodied Flappy Bird](https://patriktuka.notion.site/Assignment-02-106
 Alina - [Week 2](https://ebony-airedale-9a7.notion.site/Week-2-1840b5e308314ccc94bebfb02019d412?pvs=4)
 
 Robert - [Week 2 - Reactions](https://github.com/ryq201/MLforCreativesF24/blob/main/WeeklyJournals/week2.md)
+
+Sophia - [Week 2 - Kill the Monster](https://www.notion.so/Kill-the-Monster-106bc90a12cc80ebb434d1ba74d9a39e?pvs=4)
