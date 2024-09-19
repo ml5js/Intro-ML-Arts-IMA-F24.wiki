@@ -10,3 +10,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 Clarissa - [Week 2: Teachable Machines!](https://loud-geometry-597.notion.site/Week-2-Teachable-Machines-0fefc0fda63c805d8a81c49dbaac247e?pvs=4)
 
 Tamara - [Week 2: Reading & Teachable Machines](https://www.notion.so/Week-2-Reading-Teachable-Machines-1b0c840ab4f24ba0b423a077a4ecd87f?pvs=4)
+
+Kaitlyn - [Week 2: Dog Breed This or That](https://kaitlyn-zou.notion.site/Week-2-Teachable-Machines-0f96e9c8b1fb4900ae0d413b8d507a68)
