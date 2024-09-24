@@ -7,3 +7,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
  - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch URL)
 - Yaashna Gupta - [Yaashna's Week 3 reflection](https://splashy-gallon-9c7.notion.site/Yaashna-Gupta-s-week-3-10b5f6d69cd480389d15d52d7ccfa829?pvs=25), [Yaashna's P5 body pose sketch](https://editor.p5js.org/yg2348/sketches/1FMzCSIDw)
+- Luna Chen - [Week 3 - Trolley Problem](https://xxhyz.notion.site/Assignment-3-f8325525845c4898a3f3a3b64aced958)
