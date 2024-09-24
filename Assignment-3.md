@@ -5,4 +5,5 @@
 ## Post your work
 _(Please note you are welcome to post under a pseudonym and/or password protect your published assignment. For NYU blogs, privacy options are covered in the [NYU Wordpress Knowledge Base](https://wp.nyu.edu/knowledge/). Finally, if you prefer not to post your assignment at all here, you may email the submission.)_
 
- - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch url)
+ - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch URL)
+- Yaashna Gupta -(Yaashna's Week 3 reflection)[https://splashy-gallon-9c7.notion.site/Yaashna-Gupta-s-week-3-10b5f6d69cd480389d15d52d7ccfa829?pvs=25], (Yaashna's P5 body pose sketch)[https://editor.p5js.org/yg2348/sketches/1FMzCSIDw]
