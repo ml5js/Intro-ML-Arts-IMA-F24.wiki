@@ -11,3 +11,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Clarissa Pace [Week 3: bodyPose](https://loud-geometry-597.notion.site/Week-3-bodyPose-d2796df5e7b948a6a0807a8417c57846?pvs=4)
 - Kaitlyn [Week 3: Rearrange Face Filter](https://kaitlyn-zou.notion.site/Week-3-Body-Models-Rearrange-Face-Filter-10ca6ee96929800795fbf2ace3720796)
 - Noah [Week 3](https://www.notion.so/Intro-to-ML-week-3-10df2df01ac280b395faf08b457a02b6?pvs=4)
+- Tamara [Week 3:bodyPose and readings](https://www.notion.so/Week-3-7518347a5116473798a76976ebc5a02e?pvs=4)
