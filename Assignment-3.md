@@ -17,3 +17,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Christina Wu - [Week 3: Flappy Millie 2.0](https://observant-orca-78e.notion.site/Week-3-Flappy-Millie-3-0-10c13280a8bc8090a856d92c6aef414f?pvs=4)
 - Claire [Week 3: open the umbrella](https://equal-notebook-5fd.notion.site/Week-3-10dd1e5d03e48075a908e99cf3915f0f?pvs=4)
 - Robert - [Week 3 - Body Painter](https://github.com/ryq201/MLforCreativesF24/blob/main/WeeklyJournals/week3.md)
+- Leah - [Week 3 - Face mask](https://incongruous-glider-de0.notion.site/W3-Body-Models-61e4215136e343619f6c92edc24cd791?pvs=4)
