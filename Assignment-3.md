@@ -18,3 +18,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Claire [Week 3: open the umbrella](https://equal-notebook-5fd.notion.site/Week-3-10dd1e5d03e48075a908e99cf3915f0f?pvs=4)
 - Robert - [Week 3 - Body Painter](https://github.com/ryq201/MLforCreativesF24/blob/main/WeeklyJournals/week3.md)
 - Leah - [Week 3 - Face mask](https://incongruous-glider-de0.notion.site/W3-Body-Models-61e4215136e343619f6c92edc24cd791?pvs=4)
+- Sophia - [Week 3 - Destroy It!](https://www.notion.so/W3-Destroy-It-10dbc90a12cc8087934cfb2924bee4fe?pvs=4)
