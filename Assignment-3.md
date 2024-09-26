@@ -20,3 +20,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Leah - [Week 3 - Face mask](https://incongruous-glider-de0.notion.site/W3-Body-Models-61e4215136e343619f6c92edc24cd791?pvs=4)
 - Sophia - [Week 3 - Destroy It!](https://www.notion.so/W3-Destroy-It-10dbc90a12cc8087934cfb2924bee4fe?pvs=4)
 - Ava - [Assignment 3](https://aerial-marscapone-10a.notion.site/Assignment-3-10bf79920b4f8051be15ce6316c8958e?pvs=4)
+- Alina - [Assignment 3](https://ebony-airedale-9a7.notion.site/Week-3-f30fb898823f4cceadb7f87e6d8abb62?pvs=4)
