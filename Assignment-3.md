@@ -13,3 +13,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Noah [Week 3](https://www.notion.so/Intro-to-ML-week-3-10df2df01ac280b395faf08b457a02b6?pvs=4)
 - Tamara [Week 3: bodyPose and readings](https://www.notion.so/Week-3-7518347a5116473798a76976ebc5a02e?pvs=4)
 - Patrik [Assignment 03 - Harder, Okay, Faster, Stronger](https://patriktuka.notion.site/Assignment-03-10d8587e3eb380219d3cf08ecf658e48)
+- Yiwa(Eva)He [Week 3:Connect the dots](https://www.notion.so/Week-3-BodyPose-10d6c7a2f24d8017b064e51974562dec)
