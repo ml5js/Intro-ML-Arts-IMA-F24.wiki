@@ -9,3 +9,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Luna Chen - [Week 4 - Hand Pose Particle Effect](https://editor.p5js.org/XXHYZ/sketches/Bx8nDj164)
 - Yaashna Gupta - [Yaashna's Week 4 reflection](https://splashy-gallon-9c7.notion.site/Week-4-1125f6d69cd480b5a979f61afe59f388), [Hand Pose Kaledioscope](https://editor.p5js.org/yg2348/sketches/EHTmfl2Ed)
 - Clarissa Pace - [Week 4: HandPose](https://loud-geometry-597.notion.site/Week-4-Face-and-Hand-Models-10dfc0fda63c80f7a692fb7ea3ad4518?pvs=4)
+- Kaitlyn - [Week 4: HandPose Spotlight](https://kaitlyn-zou.notion.site/Week-4-Face-and-Hand-Models-112a6ee9692980ad9bf7f02d56fb910e?pvs=4)
