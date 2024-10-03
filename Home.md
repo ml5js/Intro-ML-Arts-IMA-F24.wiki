@@ -1,5 +1,3 @@
-[code in class](https://editor.p5js.org/ima_ml/sketches/8xB4wpH16)
-
 Welcome to the Intro-ML-Arts-IMA-F24 wiki!
 
 ## Assignments
