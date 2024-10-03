@@ -13,3 +13,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Yiwa(Eva) He - [Week 4: magnifiedImage](https://www.notion.so/Week-4-Face-and-Hand-Models-1146c7a2f24d80d59524ce1ed20a55b1)
 - Christina Wu - [Week 4: Gummy Bear Hunt](https://observant-orca-78e.notion.site/Gummy-Bear-Hunt-11313280a8bc80e9b150d2e5eec21463?pvs=4)
 - Alina Zeng - [Week 4: HandPose Particles](https://ebony-airedale-9a7.notion.site/Week-4-1133c8d0811c801db15dd7a05f04bdf6?pvs=4)
+- Sophia Sun - [Week 4 : Destroy It! v2](https://www.notion.so/Destory-It-v2-114bc90a12cc80debc16ef72570b067c?pvs=4)
