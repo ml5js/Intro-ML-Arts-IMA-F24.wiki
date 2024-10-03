@@ -18,3 +18,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Patrik Tuka - [Week 4: PhotoBooth](https://patriktuka.notion.site/Assignment-04-1138587e3eb3807aab00d5271409fa64)
 - Leah Yu - [Week 4 : oceanWave](https://incongruous-glider-de0.notion.site/W4-p5-WEBGL-Face-and-Hand-Models-2c48994b02ea46bfbd011b27c352127a?pvs=4)
 - Tamara Bueno [Week 4: HandPose](https://www.notion.so/Week4-HandPose-e606c91a508d416b88b4a586acb50214?pvs=4)
+- Noah Lee [Week 4: Handpose](https://www.notion.so/Intro-to-ML-week-4-114f2df01ac2800dbfbdeb09a566f447?pvs=4)
