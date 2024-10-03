@@ -16,3 +16,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Alina Zeng - [Week 4: HandPose Particles](https://ebony-airedale-9a7.notion.site/Week-4-1133c8d0811c801db15dd7a05f04bdf6?pvs=4)
 - Sophia Sun - [Week 4 : Destroy It! v2](https://www.notion.so/Destory-It-v2-114bc90a12cc80debc16ef72570b067c?pvs=4)
 - Patrik Tuka - [Week 4: PhotoBooth](https://patriktuka.notion.site/Assignment-04-1138587e3eb3807aab00d5271409fa64)
+- Leah Yu - [Week 4 : oceanWave](https://incongruous-glider-de0.notion.site/W4-p5-WEBGL-Face-and-Hand-Models-2c48994b02ea46bfbd011b27c352127a?pvs=4)
