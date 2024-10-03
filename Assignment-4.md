@@ -10,3 +10,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Yaashna Gupta - [Yaashna's Week 4 reflection](https://splashy-gallon-9c7.notion.site/Week-4-1125f6d69cd480b5a979f61afe59f388), [Hand Pose Kaledioscope](https://editor.p5js.org/yg2348/sketches/EHTmfl2Ed)
 - Clarissa Pace - [Week 4: HandPose](https://loud-geometry-597.notion.site/Week-4-Face-and-Hand-Models-10dfc0fda63c80f7a692fb7ea3ad4518?pvs=4)
 - Kaitlyn - [Week 4: HandPose Spotlight](https://kaitlyn-zou.notion.site/Week-4-Face-and-Hand-Models-112a6ee9692980ad9bf7f02d56fb910e?pvs=4)
+- Yiwa(Eva) He - [Week 4: magnifiedImage](https://www.notion.so/Week-4-Face-and-Hand-Models-1146c7a2f24d80d59524ce1ed20a55b1)
+- Christina Wu - [Week 4: Gummy Bear Hunt](https://observant-orca-78e.notion.site/Gummy-Bear-Hunt-11313280a8bc80e9b150d2e5eec21463?pvs=4)
