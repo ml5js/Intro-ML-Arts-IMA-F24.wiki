@@ -1,9 +1,5 @@
 Welcome to the Intro-ML-Arts-IMA-F24 wiki!
 
-## In class examples 10/3
-* https://editor.p5js.org/ima_ml/sketches/hyxD1BVVn
-
-
 ## Assignments
 
 * [Assignment 1](Assignment-1)
