@@ -6,7 +6,8 @@ Welcome to the Intro-ML-Arts-IMA-F24 wiki!
 * [Assignment 2](Assignment-2)
 * [Assignment 3](Assignment-3)
 * [Assignment 4](Assignment-4)
-* [ml5.js Project](ml5.js-Project)
+* [ml5.js Project Step 1](ml5.js-Project-1)
+* [ml5.js Project Step 2](ml5.js-Project-2)
 
 
 ## Final
