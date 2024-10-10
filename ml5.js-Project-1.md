@@ -12,3 +12,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Sophia - [Project Step 1](https://www.notion.so/W5-11bbc90a12cc8093a98fffa8617d5e1b?pvs=4)
 - Yiwa(Eva) He - [Project Step 1](https://www.notion.so/Week-5-Project-Step-1-11b6c7a2f24d8001bffcd5874f75f29a)
 - Christina Wu - [Project Step 1](https://observant-orca-78e.notion.site/Week-5-11a13280a8bc8052a4d3e6bcbeec667b?pvs=4)
+- Alina Zeng - [Project Step 1](https://ebony-airedale-9a7.notion.site/Week-5-11b3c8d0811c808a921dd64715254453?pvs=4)
