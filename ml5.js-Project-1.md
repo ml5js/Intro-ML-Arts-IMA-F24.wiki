@@ -15,3 +15,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Alina Zeng - [Project Step 1](https://ebony-airedale-9a7.notion.site/Week-5-11b3c8d0811c808a921dd64715254453?pvs=4)
 - Robert Qu = [Project Proposal](https://github.com/ryq201/MLforCreativesF24/blob/main/WeeklyJournals/week5.md)
 - Noah Lee - [Project Step 1](https://www.notion.so/Intro-to-ML-week-5-11bf2df01ac280beafadde0befe115e6?pvs=4)
+- Tamara Bueno - [Project Step 1](https://www.notion.so/Week-5-Training-a-Neural-Network-116a7ed4e9fb80cfbd2fde92f1f31e5c?pvs=4)
