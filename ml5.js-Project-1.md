@@ -10,3 +10,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Clarissa - [Project Step 1](https://loud-geometry-597.notion.site/Week-5-Neural-Networks-113fc0fda63c80b3b12ac4995d868cce?pvs=4)
 - Kaitlyn - [Project Step 1](https://kaitlyn-zou.notion.site/Week-5-ML-for-Creativity-Project-Outline-119a6ee969298049bc1bd0ac9d6bac87)
 - Sophia - [Project Step 1](https://www.notion.so/W5-11bbc90a12cc8093a98fffa8617d5e1b?pvs=4)
+- Yiwa(Eva) He - [Project Step 1](https://www.notion.so/Week-5-Project-Step-1-11b6c7a2f24d8001bffcd5874f75f29a)
+- Christina Wu - [Project Step 1](https://observant-orca-78e.notion.site/Week-5-11a13280a8bc8052a4d3e6bcbeec667b?pvs=4)
