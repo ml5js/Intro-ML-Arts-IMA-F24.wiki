@@ -17,5 +17,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Noah Lee - [Project Step 1](https://www.notion.so/Intro-to-ML-week-5-11bf2df01ac280beafadde0befe115e6?pvs=4)
 - Tamara Bueno - [Project Step 1](https://www.notion.so/Week-5-Training-a-Neural-Network-116a7ed4e9fb80cfbd2fde92f1f31e5c?pvs=4)
 - Claire Zhao - [Project Step 1](https://equal-notebook-5fd.notion.site/Week-5-11bd1e5d03e48035bb05f405598ace3e?pvs=4)
-
+- Ava Auffret - [Project Step 1](https://aerial-marscapone-10a.notion.site/Assignment-5-11bf79920b4f8069b09fc3c25d167c68?pvs=4)
 - Patrik Tuka - [AirGuitar Mini](https://patriktuka.notion.site/Assignment-05-two-part-1188587e3eb3804aaf9eee45f5103c34?pvs=4)
