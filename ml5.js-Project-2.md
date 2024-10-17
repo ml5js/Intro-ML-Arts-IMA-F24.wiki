@@ -17,3 +17,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - ALina [Flowerpaint](https://ebony-airedale-9a7.notion.site/Midterm-1223c8d0811c802cae51e3dfdfcf13b1?pvs=4)
 - Ava [Project Part 2](https://aerial-marscapone-10a.notion.site/Assignment-6-11ff79920b4f802dbcb9cf952df06a41?pvs=4)
 - Sophia [Kill the Monster v2](https://www.notion.so/Kill-the-Monster-v2-122bc90a12cc80eea4b5d068df292866?pvs=4)
+- Claire [digital pet](https://equal-notebook-5fd.notion.site/Week-6-Digital-Pet-121d1e5d03e480828c21f869d034d15d?pvs=4)
