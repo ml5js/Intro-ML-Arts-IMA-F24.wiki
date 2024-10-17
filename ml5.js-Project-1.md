@@ -19,3 +19,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Claire Zhao - [Project Step 1](https://equal-notebook-5fd.notion.site/Week-5-11bd1e5d03e48035bb05f405598ace3e?pvs=4)
 - Ava Auffret - [Project Step 1](https://aerial-marscapone-10a.notion.site/Assignment-5-11bf79920b4f8069b09fc3c25d167c68?pvs=4)
 - Patrik Tuka - [AirGuitar Mini](https://patriktuka.notion.site/Assignment-05-two-part-1188587e3eb3804aaf9eee45f5103c34?pvs=4)
+- Leah Yu - [Project Step 1](https://incongruous-glider-de0.notion.site/W5-6-Neural-Network-midterm-114aeaa0cb31805e859ad1bc735cd862?pvs=4)
