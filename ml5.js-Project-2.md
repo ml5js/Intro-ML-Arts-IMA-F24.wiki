@@ -10,3 +10,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Clarissa - [Midterm?](https://loud-geometry-597.notion.site/MidTerm-Cooking-Game-120fc0fda63c808793e8c0cc2ac007c5?pvs=4)
 
 - Luna - [ml5.js Project Part 2](https://xxhyz.notion.site/Assignment-6-11883d2355758048b96ef08f2c1ce51c), [Hand Paint](https://editor.p5js.org/XXHYZ/sketches/v2t6Z1j7S)
+
+- Noah - [Midterm progress](https://www.notion.so/Intro-to-ML-week-5-11bf2df01ac280beafadde0befe115e6?pvs=4)
