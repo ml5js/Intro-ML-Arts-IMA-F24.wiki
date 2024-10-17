@@ -24,3 +24,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Tamara [HeartPose](https://www.notion.so/Week-6-Neutral-Network-pt-2-11fa7ed4e9fb80de8c05c044532b8f37?pvs=4)
 
 - ALina [Flowerpaint](https://ebony-airedale-9a7.notion.site/Midterm-1223c8d0811c802cae51e3dfdfcf13b1?pvs=4)
+
+- Ava [Project Part 2](https://aerial-marscapone-10a.notion.site/Assignment-6-11ff79920b4f802dbcb9cf952df06a41?pvs=4)
