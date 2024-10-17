@@ -20,3 +20,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Claire [digital pet](https://equal-notebook-5fd.notion.site/Week-6-Digital-Pet-121d1e5d03e480828c21f869d034d15d?pvs=4)
 - Patrik - [Embodied Synthesis](https://patriktuka.notion.site/Assignment-05-two-part-1188587e3eb3804aaf9eee45f5103c34?pvs=4), [p5 sketch](https://editor.p5js.org/pt2591/sketches/fOsjpOziN)
 - Noah - [Midterm project](https://www.notion.so/Intro-to-ML-week-5-11bf2df01ac280beafadde0befe115e6?pvs=4)
+- Robert - [Painter V2](https://github.com/ryq201/MLforCreativesF24/blob/main/WeeklyJournals/week6.md)
