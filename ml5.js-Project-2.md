@@ -22,3 +22,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Christina Wu - [HandBeats](https://observant-orca-78e.notion.site/HandBeats-12113280a8bc80d4ac4acd62f4eb9db4)
 
 - Tamara [HeartPose](https://www.notion.so/Week-6-Neutral-Network-pt-2-11fa7ed4e9fb80de8c05c044532b8f37?pvs=4)
+
+- ALina [Flowerpaint](https://ebony-airedale-9a7.notion.site/Midterm-1223c8d0811c802cae51e3dfdfcf13b1?pvs=4)
