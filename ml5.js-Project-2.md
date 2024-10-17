@@ -14,3 +14,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Yaashna - [Week 5](https://splashy-gallon-9c7.notion.site/Week-5-1225f6d69cd480bbb25cf466840e0801)
 
 - Leah - [ml5.js Project Part 2](https://incongruous-glider-de0.notion.site/W5-6-Neural-Network-midterm-114aeaa0cb31805e859ad1bc735cd862?pvs=4)
+
+- Kaitlyn - [Clear the Fog](https://kaitlyn-zou.notion.site/Week-6-Clear-the-Fog-121a6ee9692980179acad99949e6c271)
