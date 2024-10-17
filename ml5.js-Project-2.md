@@ -16,3 +16,7 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Leah - [ml5.js Project Part 2](https://incongruous-glider-de0.notion.site/W5-6-Neural-Network-midterm-114aeaa0cb31805e859ad1bc735cd862?pvs=4)
 
 - Kaitlyn - [Clear the Fog](https://kaitlyn-zou.notion.site/Week-6-Clear-the-Fog-121a6ee9692980179acad99949e6c271)
+
+- Eva(Yiwa) He - [Pac-Man](https://www.notion.so/Pac-Man-1226c7a2f24d800f9e3aff0990ce2c01)
+
+- Christina Wu - [HandBeats](https://observant-orca-78e.notion.site/HandBeats-12113280a8bc80d4ac4acd62f4eb9db4)
