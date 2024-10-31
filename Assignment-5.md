@@ -16,3 +16,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Claire Zhao - [Assignment 5: facial-emotion-detection](https://equal-notebook-5fd.notion.site/Week-7-12fd1e5d03e4808d9a69c120a6f09ce8?pvs=4)
 - Tamara Bueno - [Assignment 5: Transformers](https://www.notion.so/Week-7-Transformers-129a7ed4e9fb80ff8606c7619e4a0eb3?pvs=4)
 - Sophia Sun - [Assignment 5: Emotion Detector](https://www.notion.so/Emotion-Detector-130bc90a12cc8085a892edab22ca4d29?pvs=4)
+- Patrik Tuka - [Assignment 06: Depth Estimation](https://patriktuka.notion.site/Assignment-06-1308587e3eb380fc81aaf203ce671387?pvs=73)
