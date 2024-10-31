@@ -13,3 +13,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Leah - [Assignment 5: p5 Cat API](https://incongruous-glider-de0.notion.site/W8-P5-website-Cat-API-114aeaa0cb31805699b3f74b0aabcb3a?pvs=4)
 - Yiwa(Eva) He - [Assignment 5: Halloween Dog](https://www.notion.so/Week-7-Transformers-js-with-p5-js-1306c7a2f24d809da59de4a6383d80a4)
 - Christina Wu - [Assignment 5: Sunset](https://observant-orca-78e.notion.site/Sunset-13013280a8bc8020a80cea5778f29e60)
+- Claire Zhao - [Assignment 5: facial-emotion-detection](https://equal-notebook-5fd.notion.site/Week-7-12fd1e5d03e4808d9a69c120a6f09ce8?pvs=4)
