@@ -9,3 +9,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch URL)
 - Luna - [Week 6: LLM](https://xxhyz.notion.site/Assignment-6-13083d23557580659c55ef338d9cad66)
 - Clarissa - [Week 6: Random Recipe](https://loud-geometry-597.notion.site/Week-7-Language-Models-137fc0fda63c80b78372e66f503559c7?pvs=4)
+- Yiwa(Eva) He - [Week 6: Travel Plan](https://www.notion.so/Week-8-Language-Models-1376c7a2f24d80cd96f2e07e6de65df0)
+- Christina Wu - [Week 6: LLM&Markov](https://observant-orca-78e.notion.site/LLM-Markov-13713280a8bc80a296c1d1352381f008)
