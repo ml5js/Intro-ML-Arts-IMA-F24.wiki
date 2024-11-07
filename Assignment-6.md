@@ -12,3 +12,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Yiwa(Eva) He - [Week 6: Travel Plan](https://www.notion.so/Week-8-Language-Models-1376c7a2f24d80cd96f2e07e6de65df0)
 - Christina Wu - [Week 6: LLM&Markov](https://observant-orca-78e.notion.site/LLM-Markov-13713280a8bc80a296c1d1352381f008)
 - Kaitlyn - [Week 6: LLMs + personas](https://www.notion.so/kaitlyn-zou/Week-8-LLMs-132a6ee9692980e38200df7943a24a1c)
+- Noah - [Week 6:](https://www.notion.so/Intro-to-ML-10-31-135f2df01ac280c1b996d352f0623cee?pvs=4)
