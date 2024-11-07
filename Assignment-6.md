@@ -16,3 +16,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Sophia - [Week 6: Ollama](https://www.notion.so/Ollama-llama-136bc90a12cc80bc9544e5736c319ffa?pvs=4)
 - Tamara - [Week 6: LLM](https://www.notion.so/week-9-Language-Models-134a7ed4e9fb80338d37f9f60b7ac090?pvs=4)
 - Leah - [Assignment 6: LLM](https://leahhha.xyz/%F0%9F%A4%96-Machine-Learning-for-the-Arts/W09/W09--)
+- Claire - [Week 6: Ollama](https://equal-notebook-5fd.notion.site/Week-8-Ollama-136d1e5d03e4808c8a24e1e8fa28831f?pvs=4)
