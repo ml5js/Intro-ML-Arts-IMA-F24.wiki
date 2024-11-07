@@ -11,12 +11,11 @@ Welcome to the Intro-ML-Arts-IMA-F24 wiki!
 * [Assignment 5](Assignment-5)
 * [Assignment 6](Assignment-6)
 
-
-
 ## Final
 
-* Final Proposals - TBD
-* Final Presentations - TBD
+* [Final Proposals](Final-Proposals)
+* [Final Play Testing Workshop](Final-Workshop)
+* [Final Presentations](Final-Presentations)
 
 ## Resources
 
