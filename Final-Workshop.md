@@ -1,25 +1,15 @@
-## Instructions
+The testing will follow a speed "round robin" format. The class will be divided into two groups and we'll do two rounds. For each round half the students will set up on a laptop in the class room and the other half will "view" or "interact with" or "listen to" your project for ~5-7 minutes. We'll rotate so that all "testers" will try each project and provide feedback.
 
-1. Review the [Final Project Proposal Guidelines](https://github.com/ml5js/Intro-ML-Arts-IMA-F24/tree/main/final).
-2. Link to your blog post and slides below.
+This can mean something different for each project. If you are not sure how to design your testing, e-mail me and we'll discuss. The "rule" that we will try to adhere to is no explaining of the project until after the user has viewed/interacted.
 
-## Thursday, 11/14
-- Name -- [blog title](post url), [slides title](slides URL)
-- Eva -
-- Claire -
-- Ava -
-- Luna -
-- Patrik -
-- Tamara -
-- Alina -
-- Leah -
+12:20
+* Setup and Preparation
 
-## Thursday, 11/21
-- Kaitlyn -
-- Yaashna -
-- Khushi -
-- Robert -
-- Sophia -
-- Noah -
-- Clarissa -
-- Christina -  
+### Group A Presenters: 12:40-1:40
+* TBD
+
+### Group B Presenters: 2:00 - 3:00pm
+* TBD
+
+### 3:00
+* Course Evaluations
