@@ -7,7 +7,6 @@
 - Name -- [blog title](post url), [slides title](slides URL)
 - Eva -
 - Claire -
-- Ava -
 - Luna -
 - Patrik -
 - Tamara -
@@ -15,6 +14,7 @@
 - Leah -
 
 ## Thursday, 11/21
+- Ava -
 - Kaitlyn -
 - Yaashna -
 - Khushi -
