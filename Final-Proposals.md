@@ -7,7 +7,7 @@
 - Name -- [blog title](post url), [slides title](slides URL)
 - Eva -
 - Claire -
-- Luna -
+- Luna - [Final Proposal](https://xxhyz.notion.site/Final-Proposal-13b83d23557580b3a016e4878238ebbf). [Final Proposal Slides](https://www.canva.com/design/DAGWNDhZ878/fDMdW0zfNUo11weshgr6LQ/view?utm_content=DAGWNDhZ878&utm_campaign=designshare&utm_medium=link&utm_source=editor#2)
 - Patrik -
 - Tamara -
 - Alina -
