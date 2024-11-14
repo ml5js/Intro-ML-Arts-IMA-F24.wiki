@@ -20,6 +20,6 @@
 - Khushi -
 - Robert -
 - Sophia -
-- Noah -
+- Noah - [Final Proposal](https://www.notion.so/Intro-to-ML-Final-Project-Proposal-ITP-IMA-Chatbot-Noah-Lee-13ef2df01ac28051b15bdb68f8177b78?pvs=4)
 - Clarissa -
 - Christina -  
