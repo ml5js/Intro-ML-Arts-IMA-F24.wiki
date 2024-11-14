@@ -19,3 +19,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Claire - [Week 6: Ollama](https://equal-notebook-5fd.notion.site/Week-8-Ollama-136d1e5d03e4808c8a24e1e8fa28831f?pvs=4)
 - Ava - [Assignment 6: Markov](https://aerial-marscapone-10a.notion.site/Week-6-11ff79920b4f80389f00ec1846807c46?pvs=4)
 - Patrik - [Week 06: Ollama Exploration](https://patriktuka.notion.site/Assignment-07-1358587e3eb380c28900fab5c87b3293?pvs=4)
+- Alina - [Week 6: LLM](https://ebony-airedale-9a7.notion.site/Week-6-1373c8d0811c80efa5aff7770c5d68fb?pvs=4)
