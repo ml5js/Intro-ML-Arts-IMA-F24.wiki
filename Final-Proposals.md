@@ -11,7 +11,7 @@
 - Patrik - [3Depth - Proposal](https://patriktuka.notion.site/Final-Project-Proposal-01-13e8587e3eb38000a786e7e674db0d99?pvs=4), [3Depth - Slide Deck](https://docs.google.com/presentation/d/1PIw11TUzTnDZTk9BD0QnFRVSNG3_SIuzDXhTAhSk6H0/edit?usp=sharing)
 - Tamara - [Final Project Proposal](https://fluttering-hamburger-9c9.notion.site/Week-10-Final-Project-Fine-Tuning-11-14-138a7ed4e9fb80698e11ff4c87276aad?pvs=4), [Surreal Vision](https://www.canva.com/design/DAGWamCXB-o/BsIQKSf40-D47dcYwOU44w/view?utm_content=DAGWamCXB-o&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h081ded07c6)
 - Alina - [Final Project Proposal](https://ebony-airedale-9a7.notion.site/Final-Proposal-13e3c8d0811c80a99005f8367c16eaf6?pvs=4), [Slides](https://docs.google.com/presentation/d/1TJZJoCRJWmSfANpOW-ShZE6H9dOaDpHNH9VjjfaHRiM/edit?usp=sharing)
-- Leah -
+- Leah - [Final Project Proposal](https://leahhha.xyz/Doing-It-in-Public/%F0%9F%A4%96-Machine-Learning-for-the-Arts/W10/W10---My-Final-Project-Proposal)
 
 ## Thursday, 11/21
 - Ava -
