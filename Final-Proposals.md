@@ -6,7 +6,7 @@
 ## Thursday, 11/14
 - Name -- [blog title](post url), [slides title](slides URL)
 - Eva - [Hand Shadow - Proposal](https://www.notion.so/Final-Proposal-13e6c7a2f24d8080bb4cca1be33617e9). [Hand Shadow - Slides](https://docs.google.com/presentation/d/1W5EWyv2QqxdkPse9YgF_0i4STVMY_t7ojbCOIC2OPPg/edit#slide=id.ge1d838b627_0_34)
-- Claire - ["Touchable" screen](https://equal-notebook-5fd.notion.site/Final-Proposal-Touchable-Screen-TBD-13bd1e5d03e480a2b7e3e7142e1f18cf?pvs=4)
+- Claire - [Final proposal - "Touchable" screen](https://equal-notebook-5fd.notion.site/Final-Proposal-Touchable-Screen-TBD-13bd1e5d03e480a2b7e3e7142e1f18cf?pvs=4)
 - Luna - [Final Proposal](https://xxhyz.notion.site/Final-Proposal-13b83d23557580b3a016e4878238ebbf). [Final Proposal Slides](https://www.canva.com/design/DAGWNDhZ878/fDMdW0zfNUo11weshgr6LQ/view?utm_content=DAGWNDhZ878&utm_campaign=designshare&utm_medium=link&utm_source=editor#2)
 - Patrik - [3Depth - Proposal](https://patriktuka.notion.site/Final-Project-Proposal-01-13e8587e3eb38000a786e7e674db0d99?pvs=4), [3Depth - Slide Deck](https://docs.google.com/presentation/d/1PIw11TUzTnDZTk9BD0QnFRVSNG3_SIuzDXhTAhSk6H0/edit?usp=sharing)
 - Tamara - [Final Project Proposal](https://fluttering-hamburger-9c9.notion.site/Week-10-Final-Project-Fine-Tuning-11-14-138a7ed4e9fb80698e11ff4c87276aad?pvs=4), [Surreal Vision](https://www.canva.com/design/DAGWamCXB-o/BsIQKSf40-D47dcYwOU44w/view?utm_content=DAGWamCXB-o&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h081ded07c6)
