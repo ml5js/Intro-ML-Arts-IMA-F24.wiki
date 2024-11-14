@@ -8,7 +8,7 @@
 - Eva -
 - Claire -
 - Luna - [Final Proposal](https://xxhyz.notion.site/Final-Proposal-13b83d23557580b3a016e4878238ebbf). [Final Proposal Slides](https://www.canva.com/design/DAGWNDhZ878/fDMdW0zfNUo11weshgr6LQ/view?utm_content=DAGWNDhZ878&utm_campaign=designshare&utm_medium=link&utm_source=editor#2)
-- Patrik -
+- Patrik - [3Depth - Proposal](https://patriktuka.notion.site/Final-Project-Proposal-01-13e8587e3eb38000a786e7e674db0d99?pvs=4), [3Depth - Slide Deck](https://docs.google.com/presentation/d/1PIw11TUzTnDZTk9BD0QnFRVSNG3_SIuzDXhTAhSk6H0/edit?usp=sharing)
 - Tamara -
 - Alina -
 - Leah -
