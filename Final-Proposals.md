@@ -16,7 +16,7 @@
 ## Thursday, 11/21
 - Ava -
 - Kaitlyn -
-- Yaashna -
+- Yaashna - [Final proposal] (https://docs.google.com/presentation/d/17qQluLIQZqbhwoIdC-Sgtd8CAxzt7fuNHRW91AdurHo/edit?usp=sharing)
 - Khushi -
 - Robert -
 - Sophia -
