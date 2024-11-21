@@ -19,7 +19,7 @@
 - Yaashna - [Final proposal](https://docs.google.com/presentation/d/17qQluLIQZqbhwoIdC-Sgtd8CAxzt7fuNHRW91AdurHo/edit?usp=sharing)
 - Khushi -
 - Robert -
-- Sophia -
+- Sophia - [Autism Simulation World](https://docs.google.com/presentation/d/1NpaZIwJPXmeNpKULN6qX_w8lsLlCbyCFJfsqeXeqErE/edit?usp=sharing)
 - Noah - [Final Proposal](https://www.notion.so/Intro-to-ML-Final-Project-Proposal-ITP-IMA-Chatbot-Noah-Lee-13ef2df01ac28051b15bdb68f8177b78?pvs=4)
 - Clarissa - [Final Proposal](https://loud-geometry-597.notion.site/Final-Project-Proposal-144fc0fda63c8071bfabc6650d5d3e5e?pvs=4), [Slide deck](https://www.figma.com/deck/naCAFBDAgaPf78hEkQPZqz/Final-Project-Proposal?node-id=0-27&t=9P0w4Tabffj0ny5f-1)
 - Christina - [Final Proposal](https://observant-orca-78e.notion.site/Attention-Please-13e13280a8bc80e59bbddd855ae3b15a?pvs=4), [Slide deck](https://www.canva.com/design/DAGWeXHojN0/_HD4obWbERt-ruLw_dd68A/edit?utm_content=DAGWeXHojN0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
