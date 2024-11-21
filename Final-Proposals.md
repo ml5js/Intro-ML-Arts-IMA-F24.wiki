@@ -14,7 +14,7 @@
 - Leah - [Final Project Proposal](https://leahhha.xyz/Doing-It-in-Public/%F0%9F%A4%96-Machine-Learning-for-the-Arts/W10/W10---My-Final-Project-Proposal)
 
 ## Thursday, 11/21
-- Ava -
+- Ava - [Final Proposal](https://aerial-marscapone-10a.notion.site/Project-Proposal-145f79920b4f80098ac4c9423d294f4a?pvs=4), [Slide Deck](https://docs.google.com/presentation/d/1-0M1WoryakiEQOFJGLZ03pevImulLf-VqEuLvmJbiCc/edit?usp=sharing)
 - Kaitlyn - [Virtual Puppeteer Proposal](https://kaitlyn-zou.notion.site/Week-9-10-Final-Proposal-13ea6ee969298094933ed4c748579a38), [Slides](https://docs.google.com/presentation/d/1GyFYRkxcsIRNr8WHu6ocMHV7bU7v2Nalz0PuoTZoBrg/edit?usp=sharing)
 - Yaashna - [Final proposal](https://docs.google.com/presentation/d/17qQluLIQZqbhwoIdC-Sgtd8CAxzt7fuNHRW91AdurHo/edit?usp=sharing)
 - Khushi -
