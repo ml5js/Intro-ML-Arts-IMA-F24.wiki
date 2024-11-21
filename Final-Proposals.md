@@ -17,7 +17,7 @@
 - Ava - [Final Proposal](https://aerial-marscapone-10a.notion.site/Project-Proposal-145f79920b4f80098ac4c9423d294f4a?pvs=4), [Slide Deck](https://docs.google.com/presentation/d/1-0M1WoryakiEQOFJGLZ03pevImulLf-VqEuLvmJbiCc/edit?usp=sharing)
 - Kaitlyn - [Virtual Puppeteer Proposal](https://kaitlyn-zou.notion.site/Week-9-10-Final-Proposal-13ea6ee969298094933ed4c748579a38), [Slides](https://docs.google.com/presentation/d/1GyFYRkxcsIRNr8WHu6ocMHV7bU7v2Nalz0PuoTZoBrg/edit?usp=sharing)
 - Yaashna - [Final proposal](https://docs.google.com/presentation/d/17qQluLIQZqbhwoIdC-Sgtd8CAxzt7fuNHRW91AdurHo/edit?usp=sharing)
-- Khushi -
+- Khushi - [Final proposal](https://www.canva.com/design/DAGXIKOL8NM/zxhu6sNN6K1oVYlyo6P6Qw/edit?utm_content=DAGXIKOL8NM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - Robert -
 - Sophia - [Autism Simulation World](https://docs.google.com/presentation/d/1NpaZIwJPXmeNpKULN6qX_w8lsLlCbyCFJfsqeXeqErE/edit?usp=sharing)
 - Noah - [Final Proposal](https://www.notion.so/Intro-to-ML-Final-Project-Proposal-ITP-IMA-Chatbot-Noah-Lee-13ef2df01ac28051b15bdb68f8177b78?pvs=4)
