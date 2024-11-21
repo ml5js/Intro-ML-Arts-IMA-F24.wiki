@@ -15,7 +15,7 @@
 
 ## Thursday, 11/21
 - Ava -
-- Kaitlyn - [Virtual Puppeteer](https://kaitlyn-zou.notion.site/Week-9-10-Final-Proposal-13ea6ee969298094933ed4c748579a38), [Slides](https://docs.google.com/presentation/d/1GyFYRkxcsIRNr8WHu6ocMHV7bU7v2Nalz0PuoTZoBrg/edit?usp=sharing)
+- Kaitlyn - [Virtual Puppeteer Proposal](https://kaitlyn-zou.notion.site/Week-9-10-Final-Proposal-13ea6ee969298094933ed4c748579a38), [Slides](https://docs.google.com/presentation/d/1GyFYRkxcsIRNr8WHu6ocMHV7bU7v2Nalz0PuoTZoBrg/edit?usp=sharing)
 - Yaashna - [Final proposal](https://docs.google.com/presentation/d/17qQluLIQZqbhwoIdC-Sgtd8CAxzt7fuNHRW91AdurHo/edit?usp=sharing)
 - Khushi -
 - Robert -
