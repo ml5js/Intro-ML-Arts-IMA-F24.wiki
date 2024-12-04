@@ -6,10 +6,11 @@ This can mean something different for each project. If you are not sure how to d
 * Setup and Preparation
 
 ### Group A Presenters: 12:40-1:40
-* TBD
+* Clarissa, Claire, Noah, Kaitlyn, Kushi, Tamara, Alina, Luna
 
 ### Group B Presenters: 2:00 - 3:00pm
-* TBD
+* Patrik, Sophia, Eva, Yaashna, Christina, Ava, Leah, Robert
+
 
 ### 3:00
 * Course Evaluations
