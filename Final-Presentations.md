@@ -5,7 +5,7 @@
 
 ## Thursday, 12/12
 
-- Name -- [title](URL)
+- 👋 Welcome!
 - Kaitlyn -- 
 - Leah -- 
 - Christina -- 
