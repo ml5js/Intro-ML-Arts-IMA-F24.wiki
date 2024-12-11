@@ -6,7 +6,7 @@ This can mean something different for each project. If you are not sure how to d
 * Setup and Preparation
 
 ### Group A Presenters: 12:40-1:40
-* Clarissa, Claire, Noah, Kaitlyn, Kushi, Tamara, Alina, Luna
+* Clarissa, Claire, Noah, Kaitlyn, Khushi, Tamara, Alina, Luna
 
 ### Group B Presenters: 2:00 - 3:00pm
 * Patrik, Sophia, Eva, Yaashna, Christina, Ava, Leah, Robert
