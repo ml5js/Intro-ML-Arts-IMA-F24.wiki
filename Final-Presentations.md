@@ -7,4 +7,5 @@
 
 - Name -- [title](URL)
 - Patrik Tuka -- [3D Depth Estimation](https://patriktuka.notion.site/Final-Project-Execution-1538587e3eb3805d85e6f21418b96876?pvs=4)
+- Clarissa Pace -- [Clarissa's Kitchen](https://loud-geometry-597.notion.site/Final-Project-Presentation-158fc0fda63c809a9287ede4666fc0fb?pvs=4)
 - ORDER TBD
