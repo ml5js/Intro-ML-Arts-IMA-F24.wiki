@@ -13,7 +13,7 @@
 - Clarissa Pace -- [Clarissa's Kitchen](https://loud-geometry-597.notion.site/Final-Project-Presentation-158fc0fda63c809a9287ede4666fc0fb?pvs=4)
 - Sophia -- 
 - Noah -- 
-- BREAK
+- 🌒 BREAK
 - Tamara -- 
 - Claire -- 
 - Eva -- 
@@ -23,3 +23,4 @@
 - Ava -- 
 - Robert -- 
 - Luna -- 
+- 🙏 Thank you!
