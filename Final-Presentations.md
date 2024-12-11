@@ -22,5 +22,5 @@
 - Khushi -- 
 - Ava -- 
 - Robert -- 
-- Luna -- 
+- Luna -- [Momentum](https://xxhyz.notion.site/Final-Documentation-Momentum-13b83d23557580b3a016e4878238ebbf?pvs=4)
 - 🙏 Thank you!
