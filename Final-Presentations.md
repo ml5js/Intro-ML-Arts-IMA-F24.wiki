@@ -12,7 +12,7 @@
 - Alina -- 
 - Clarissa Pace -- [Clarissa's Kitchen](https://loud-geometry-597.notion.site/Final-Project-Presentation-158fc0fda63c809a9287ede4666fc0fb?pvs=4)
 - Sophia -- 
-- Noah -- 
+- Noah -- [Final Presentation & Documentation Link](https://docs.google.com/presentation/d/1JOB1yk0Be_XEbUthjBqo8jrT6g3NYyftOWr90avBAr8/edit?usp=sharing)
 - 🌒 BREAK
 - Tamara -- 
 - Claire -- 
