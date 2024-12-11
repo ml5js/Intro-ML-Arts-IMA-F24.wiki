@@ -6,4 +6,5 @@
 ## Thursday, 12/12
 
 - Name -- [title](URL)
+- Patrik Tuka -- [3D Depth Estimation](https://patriktuka.notion.site/Final-Project-Execution-1538587e3eb3805d85e6f21418b96876?pvs=4)
 - ORDER TBD
