@@ -6,6 +6,20 @@
 ## Thursday, 12/12
 
 - Name -- [title](URL)
-- Patrik Tuka -- [3D Depth Estimation](https://patriktuka.notion.site/Final-Project-Execution-1538587e3eb3805d85e6f21418b96876?pvs=4)
+- Kaitlyn -- 
+- Leah -- 
+- Christina -- 
+- Alina -- 
 - Clarissa Pace -- [Clarissa's Kitchen](https://loud-geometry-597.notion.site/Final-Project-Presentation-158fc0fda63c809a9287ede4666fc0fb?pvs=4)
-- ORDER TBD
+- Sophia -- 
+- Noah -- 
+- BREAK
+- Tamara -- 
+- Claire -- 
+- Eva -- 
+- Yaashna -- 
+- Patrik Tuka -- [3D Depth Estimation](https://patriktuka.notion.site/Final-Project-Execution-1538587e3eb3805d85e6f21418b96876?pvs=4)
+- Khushi -- 
+- Ava -- 
+- Robert -- 
+- Luna -- 
