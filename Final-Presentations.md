@@ -6,6 +6,7 @@
 ## Thursday, 12/12
 
 - 👋 Welcome!
+- Yaashna -- 
 - Kaitlyn -- [Virtual Puppeteer](https://kaitlyn-zou.notion.site/Virtual-Puppeteer-145a6ee9692980b3a854ed8400323527)
 - Leah -- [Crisp Dreams](https://drive.google.com/file/d/1EWJi7yV45S2KMt1EBtJwTO2smp2PKx6m/view?usp=sharing)
 - Christina -- [Attention-Documentation](https://observant-orca-78e.notion.site/Attention-Please-15a13280a8bc80909bbcec3e97b28bab?pvs=4), [Attention-Slides](https://www.canva.com/design/DAGZC4tlz_M/DV_gGVjOBtDviT7MDPBDIg/edit?utm_content=DAGZC4tlz_M&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
@@ -13,11 +14,10 @@
 - Clarissa -- [Cooking Game](https://loud-geometry-597.notion.site/Final-Project-Presentation-158fc0fda63c809a9287ede4666fc0fb?pvs=4), [Slides](https://www.figma.com/slides/Bm2Etsh8aEEDsJyGd9G6si/Final-Presentation---Machine-Learning?node-id=1-25&t=IGWuiR0IxArytQCs-1)
 - Sophia -- 
 - Noah -- [Final Presentation & Documentation Link](https://docs.google.com/presentation/d/1JOB1yk0Be_XEbUthjBqo8jrT6g3NYyftOWr90avBAr8/edit?usp=sharing)
-- Tamara -- [Surreal Visions](), [Slides](https://www.canva.com/design/DAGYwE3xvm8/tqesUjLhmGjTjKyb75-KCg/view?utm_content=DAGYwE3xvm8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7aba4a6f6e)
 - 🌒 BREAK
+- Tamara -- [Surreal Visions](), [Slides](https://www.canva.com/design/DAGYwE3xvm8/tqesUjLhmGjTjKyb75-KCg/view?utm_content=DAGYwE3xvm8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7aba4a6f6e)
 - Claire -- 
 - Eva -- [LIVE-Documentation](https://www.notion.so/LIVE-1596c7a2f24d80eb86a1fb3b12f26d73), [LIVE-Slides](https://docs.google.com/presentation/d/1ndBKcF274HDTZoVcNW2e7NTFEpLhtSlwp6TzOhnj5jA/edit#slide=id.g1f3372a3fec_1_216)
-- Yaashna -- 
 - Patrik Tuka -- [3D Depth Estimation](https://patriktuka.notion.site/Final-Project-Execution-1538587e3eb3805d85e6f21418b96876?pvs=4)
 - Khushi -- 
 - Ava -- 
