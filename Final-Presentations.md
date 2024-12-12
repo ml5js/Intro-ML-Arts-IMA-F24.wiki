@@ -6,7 +6,7 @@
 ## Thursday, 12/12
 
 - 👋 Welcome!
-- Kaitlyn -- 
+- Kaitlyn -- [Virtual Puppeteer](https://kaitlyn-zou.notion.site/Virtual-Puppeteer-145a6ee9692980b3a854ed8400323527)
 - Leah -- 
 - Christina -- 
 - Alina -- 
