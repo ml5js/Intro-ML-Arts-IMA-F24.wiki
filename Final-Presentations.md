@@ -7,7 +7,7 @@
 
 - 👋 Welcome!
 - Kaitlyn -- [Virtual Puppeteer](https://kaitlyn-zou.notion.site/Virtual-Puppeteer-145a6ee9692980b3a854ed8400323527)
-- Leah -- [Crisp Dreams](https://drive.google.com/file/d/1xHskbLh_k3COquPc1B9PGovyi1e98bu3/view?usp=sharing)
+- Leah -- [Crisp Dreams](https://drive.google.com/file/d/1EWJi7yV45S2KMt1EBtJwTO2smp2PKx6m/view?usp=sharing)
 - Christina -- [Attention-Documentation](https://observant-orca-78e.notion.site/Attention-Please-15a13280a8bc80909bbcec3e97b28bab?pvs=4), [Attention-Slides](https://www.canva.com/design/DAGZC4tlz_M/DV_gGVjOBtDviT7MDPBDIg/edit?utm_content=DAGZC4tlz_M&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - Alina -- [Play Instrument](https://eggwaffles.github.io/handpose-instrument/), [Documentation](https://ebony-airedale-9a7.notion.site/Final-documentation-handpose-instrument-15a3c8d0811c80cbb865f62099284917?pvs=4)
 - Clarissa -- [Cooking Game](https://loud-geometry-597.notion.site/Final-Project-Presentation-158fc0fda63c809a9287ede4666fc0fb?pvs=4), [Slides](https://www.figma.com/slides/Bm2Etsh8aEEDsJyGd9G6si/Final-Presentation---Machine-Learning?node-id=1-25&t=IGWuiR0IxArytQCs-1)
