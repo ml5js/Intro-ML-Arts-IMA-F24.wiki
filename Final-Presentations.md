@@ -10,7 +10,7 @@
 - Leah -- 
 - Christina -- 
 - Alina -- 
-- Clarissa Pace -- [Clarissa's Kitchen](https://loud-geometry-597.notion.site/Final-Project-Presentation-158fc0fda63c809a9287ede4666fc0fb?pvs=4)
+- Clarissa Pace -- [Clarissa's Kitchen](https://loud-geometry-597.notion.site/Final-Project-Presentation-158fc0fda63c809a9287ede4666fc0fb?pvs=4), [Slides](https://www.figma.com/slides/Bm2Etsh8aEEDsJyGd9G6si/Final-Presentation---Machine-Learning?node-id=1-25&t=IGWuiR0IxArytQCs-1)
 - Sophia -- 
 - Noah -- [Final Presentation & Documentation Link](https://docs.google.com/presentation/d/1JOB1yk0Be_XEbUthjBqo8jrT6g3NYyftOWr90avBAr8/edit?usp=sharing)
 - 🌒 BREAK
