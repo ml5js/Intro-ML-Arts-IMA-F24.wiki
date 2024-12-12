@@ -13,9 +13,8 @@
 - Clarissa -- [Cooking Game](https://loud-geometry-597.notion.site/Final-Project-Presentation-158fc0fda63c809a9287ede4666fc0fb?pvs=4), [Slides](https://www.figma.com/slides/Bm2Etsh8aEEDsJyGd9G6si/Final-Presentation---Machine-Learning?node-id=1-25&t=IGWuiR0IxArytQCs-1)
 - Sophia -- 
 - Noah -- [Final Presentation & Documentation Link](https://docs.google.com/presentation/d/1JOB1yk0Be_XEbUthjBqo8jrT6g3NYyftOWr90avBAr8/edit?usp=sharing)
-- Tamara -- [Surreal Visions](), [Slides](https://www.canva.com/design/DAGYwE3xvm8/tqesUjLhmGjTjKyb75-KCg/view?
+- Tamara -- [Surreal Visions](), [Slides](https://www.canva.com/design/DAGYwE3xvm8/tqesUjLhmGjTjKyb75-KCg/view?utm_content=DAGYwE3xvm8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7aba4a6f6e)
 - 🌒 BREAK
-utm_content=DAGYwE3xvm8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7aba4a6f6e)
 - Claire -- 
 - Eva -- [LIVE-Documentation](https://www.notion.so/LIVE-1596c7a2f24d80eb86a1fb3b12f26d73), [LIVE-Slides](https://docs.google.com/presentation/d/1ndBKcF274HDTZoVcNW2e7NTFEpLhtSlwp6TzOhnj5jA/edit#slide=id.g1f3372a3fec_1_216)
 - Yaashna -- 
