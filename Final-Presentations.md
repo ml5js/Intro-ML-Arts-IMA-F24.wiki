@@ -14,7 +14,7 @@
 - Sophia -- 
 - Noah -- [Final Presentation & Documentation Link](https://docs.google.com/presentation/d/1JOB1yk0Be_XEbUthjBqo8jrT6g3NYyftOWr90avBAr8/edit?usp=sharing)
 - 🌒 BREAK
-- Tamara -- 
+- Tamara -- [Surreal Visions](), [Slides](https://www.canva.com/design/DAGYwE3xvm8/tqesUjLhmGjTjKyb75-KCg/view?utm_content=DAGYwE3xvm8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7aba4a6f6e)
 - Claire -- 
 - Eva -- 
 - Yaashna -- 
