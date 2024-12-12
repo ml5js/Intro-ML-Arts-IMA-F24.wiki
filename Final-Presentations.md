@@ -20,7 +20,7 @@
 - Eva -- [LIVE-Documentation](https://www.notion.so/LIVE-1596c7a2f24d80eb86a1fb3b12f26d73), [LIVE-Slides](https://docs.google.com/presentation/d/1ndBKcF274HDTZoVcNW2e7NTFEpLhtSlwp6TzOhnj5jA/edit#slide=id.g1f3372a3fec_1_216)
 - Patrik Tuka -- [3D Depth Estimation](https://patriktuka.notion.site/Final-Project-Execution-1538587e3eb3805d85e6f21418b96876?pvs=4)
 - Khushi -- 
-- Ava -- 
+- Ava -- [Virtual Painting](https://editor.p5js.org/ava.auffret/full/mwJDG4YDP)
 - Robert -- 
 - Luna -- [Momentum](https://xxhyz.notion.site/Final-Documentation-Momentum-13b83d23557580b3a016e4878238ebbf?pvs=4)
 - 🙏 Thank you!
