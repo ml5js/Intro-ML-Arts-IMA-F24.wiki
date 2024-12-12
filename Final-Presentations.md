@@ -16,7 +16,7 @@
 - 🌒 BREAK
 - Tamara -- [Surreal Visions](), [Slides](https://www.canva.com/design/DAGYwE3xvm8/tqesUjLhmGjTjKyb75-KCg/view?utm_content=DAGYwE3xvm8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7aba4a6f6e)
 - Claire -- 
-- Eva -- 
+- Eva -- [LIVE-Documentation](https://www.notion.so/LIVE-1596c7a2f24d80eb86a1fb3b12f26d73), [LIVE-Slides](https://docs.google.com/presentation/d/1ndBKcF274HDTZoVcNW2e7NTFEpLhtSlwp6TzOhnj5jA/edit#slide=id.g1f3372a3fec_1_216)
 - Yaashna -- 
 - Patrik Tuka -- [3D Depth Estimation](https://patriktuka.notion.site/Final-Project-Execution-1538587e3eb3805d85e6f21418b96876?pvs=4)
 - Khushi -- 
