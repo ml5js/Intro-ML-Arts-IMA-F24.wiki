@@ -15,7 +15,7 @@
 - Sophia -- 
 - Noah -- [Final Presentation & Documentation Link](https://docs.google.com/presentation/d/1JOB1yk0Be_XEbUthjBqo8jrT6g3NYyftOWr90avBAr8/edit?usp=sharing)
 - 🌒 BREAK
-- Tamara -- [Surreal Visions Link](https://editor.p5js.org/TamaraBueno/sketches/4KRrnXdvR), [Slides](https://www.canva.com/design/DAGYwE3xvm8/tqesUjLhmGjTjKyb75-KCg/view?utm_content=DAGYwE3xvm8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7aba4a6f6e)
+- Tamara -- [Surreal Visions: Link](https://editor.p5js.org/TamaraBueno/sketches/4KRrnXdvR), [Slides](https://www.canva.com/design/DAGYwE3xvm8/tqesUjLhmGjTjKyb75-KCg/view?utm_content=DAGYwE3xvm8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7aba4a6f6e)[Documentation](https://www.notion.so/Week-10-12-Project-Documentation-Surreal-Visions-141a7ed4e9fb8041acf3e7bf9627722b?pvs=4)
 - Claire -- 
 - Eva -- [LIVE-Documentation](https://www.notion.so/LIVE-1596c7a2f24d80eb86a1fb3b12f26d73), [LIVE-Slides](https://docs.google.com/presentation/d/1ndBKcF274HDTZoVcNW2e7NTFEpLhtSlwp6TzOhnj5jA/edit#slide=id.g1f3372a3fec_1_216)
 - Patrik Tuka -- [3D Depth Estimation](https://patriktuka.notion.site/Final-Project-Execution-1538587e3eb3805d85e6f21418b96876?pvs=4)
