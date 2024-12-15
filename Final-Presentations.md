@@ -21,6 +21,6 @@
 - Patrik Tuka -- [3D Depth Estimation](https://patriktuka.notion.site/Final-Project-Execution-1538587e3eb3805d85e6f21418b96876?pvs=4)
 - Khushi -- 
 - Ava -- [Virtual Painting](https://editor.p5js.org/ava.auffret/full/mwJDG4YDP)
-- Robert -- 
+- Robert -- [Illustrative Music Box](https://github.com/ryq201/MLforCreativesF24/blob/main/WeeklyJournals/finalProject.md)
 - Luna -- [Momentum](https://xxhyz.notion.site/Final-Documentation-Momentum-13b83d23557580b3a016e4878238ebbf?pvs=4)
 - 🙏 Thank you!
