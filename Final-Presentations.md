@@ -12,7 +12,7 @@
 - Christina -- [Attention-Documentation](https://observant-orca-78e.notion.site/Attention-Please-15a13280a8bc80909bbcec3e97b28bab?pvs=4), [Attention-Slides](https://www.canva.com/design/DAGZC4tlz_M/DV_gGVjOBtDviT7MDPBDIg/edit?utm_content=DAGZC4tlz_M&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - Alina -- [Play Instrument](https://eggwaffles.github.io/handpose-instrument/), [Documentation](https://ebony-airedale-9a7.notion.site/Final-documentation-handpose-instrument-15a3c8d0811c80cbb865f62099284917?pvs=4)
 - Clarissa -- [Cooking Game](https://loud-geometry-597.notion.site/Final-Project-Presentation-158fc0fda63c809a9287ede4666fc0fb?pvs=4), [Slides](https://www.figma.com/slides/Bm2Etsh8aEEDsJyGd9G6si/Final-Presentation---Machine-Learning?node-id=1-25&t=IGWuiR0IxArytQCs-1)
-- Sophia -- 
+- Sophia -- [How Distracted](https://www.notion.so/How-Distracted-15ebc90a12cc802f8a05d7f7542cd3e0?pvs=4)
 - Noah -- [Final Presentation & Documentation Link](https://docs.google.com/presentation/d/1JOB1yk0Be_XEbUthjBqo8jrT6g3NYyftOWr90avBAr8/edit?usp=sharing)
 - 🌒 BREAK
 - Tamara -- [Surreal Visions: Link](https://editor.p5js.org/TamaraBueno/sketches/4KRrnXdvR), [Slides](https://www.canva.com/design/DAGYwE3xvm8/tqesUjLhmGjTjKyb75-KCg/view?utm_content=DAGYwE3xvm8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7aba4a6f6e), [Documentation](https://www.notion.so/Week-10-12-Project-Documentation-Surreal-Visions-141a7ed4e9fb8041acf3e7bf9627722b?pvs=4)
