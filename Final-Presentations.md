@@ -6,7 +6,7 @@
 ## Thursday, 12/12
 
 - 👋 Welcome!
-- Yaashna -- 
+- Yaashna -- [Respiro](https://docs.google.com/document/d/1sYpeR1tQ9ptVjHY8yFAEaP8HXktatisRs9gxH1YnAOU/edit?usp=sharing)
 - Kaitlyn -- [Virtual Puppeteer](https://kaitlyn-zou.notion.site/Virtual-Puppeteer-145a6ee9692980b3a854ed8400323527)
 - Leah -- [Crisp Dreams](https://drive.google.com/file/d/1EWJi7yV45S2KMt1EBtJwTO2smp2PKx6m/view?usp=sharing)
 - Christina -- [Attention-Documentation](https://observant-orca-78e.notion.site/Attention-Please-15a13280a8bc80909bbcec3e97b28bab?pvs=4), [Attention-Slides](https://www.canva.com/design/DAGZC4tlz_M/DV_gGVjOBtDviT7MDPBDIg/edit?utm_content=DAGZC4tlz_M&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
