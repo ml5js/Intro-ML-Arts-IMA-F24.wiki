@@ -19,3 +19,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Patrik Tuka - [Assignment 06: Depth Estimation](https://patriktuka.notion.site/Assignment-06-1308587e3eb380fc81aaf203ce671387?pvs=73)
 - Alina Zeng - [Assignment 5: Face Parse](https://ebony-airedale-9a7.notion.site/Week-6-1323c8d0811c80399d50d6275af2a909?pvs=4)
 - Noah Lee - [Assignment](https://editor.p5js.org/Noahlee_skywalker/full/ft9Uo7DTe)
+- Yaashna Gupta - [Assignment 5](https://splashy-gallon-9c7.notion.site/Assignment-5-Week-8-1425f6d69cd48089aee1d1a8c3d13555?pvs=73)
